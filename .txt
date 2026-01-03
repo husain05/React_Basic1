@@ -1,0 +1,42 @@
+React is a Js liabrary , which is used to create the UI of an application...It is a Single page Application (SPA) means it has only one html file and it rendered only once while running react file and all the changes will done dynamically, React Works on a Virtal DOM it does not update the actual DOM every time bcz it is a slow process to update whole DOM. Virtual DOM is a light weight copy of an actual DOM and when any components updated then first Virtual DOM Updated and after comparing the real DOM with Virtual DOM through Diffing algo then it changes the updated parts of components in actual DOM. It is developed by Facebook
+why React if we have Js ?
+Because Vanilla JS is based on Imperitive approach means to fetch everything for example if we make a counter app then we have to fetch the elements and then we have to convert the value into parseInt and then increase the value then we put same value in element .
+React is based on declarative approach means just tell the end state it will do rest of its work
+
+React is all about component 
+Features of React
+Fast :- Because it works on Virtual DOM
+Component Based Architecture :-A reusable piece of code means Make one component and used every where where you need for a particular component
+SPA :- Page reload nhi hota bs content change hota rhta hai
+Reusability
+Readability
+State Mangement :- provides hooks like useState useEffects
+
+
+what is framework and Liabraries  
+Liabraries :-A library is a collection of pre-written code functions that you can import and use them whenever you need them,
+
+Framework:-A framework is a predefined structure that provides rules, patterns, and tools to build software applications.
+
+
+Create React app 
+cd folder_you_created
+npm create vite@latest my-react-app
+cd my-react-app
+npm install
+npm run dev
+experimental no
+
+Powershell se error aye agar
+Set-ExecutionPolicy RemoteSigned
+A :-yes to all
+
+
+Package.json wh file hoti hai jaha pe saari ki sarai dependencies and scripts hoti hain or unke version
+ReactDOM ek package hai jo React components ko browser ke REAL DOM me render karta hai.
+
+JSX is an Syntax extension which is used to give option in js to write HTML code
+
+
+Browser only understands html css and js so how do they understand react code so npm start will convert react code into equivalent js format
+npm start 
